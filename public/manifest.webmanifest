@@ -1,0 +1,16 @@
+{
+  "name": "E-Clothes",
+  "short_name": "E-Clothes",
+  "description": "A local-first digital closet for daily outfit planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
